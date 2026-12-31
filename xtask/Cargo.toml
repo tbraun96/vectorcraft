@@ -16,7 +16,7 @@ craft-fonts-build = { workspace = true }
 # (the apps use it), so this adds no new crate.
 tempfile = "3"
 # `cargo xtask icons` renders the app's icons to measure them. Already in Cargo.lock (craft-svg uses it).
-resvg = { version = "0.48", default-features = false }
+resvg = { version = "0.51", default-features = false }
 
 # The files of other crates that this crate compiles, for CI's test selection. The test lint takes the
 # default swatch names from swatch.rs.
